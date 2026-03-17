@@ -1,0 +1,15 @@
+# Ephemeral brain data
+ψ/active/
+ψ/memory/logs/
+
+# Cloned repos (source lives elsewhere)
+ψ/incubate/
+ψ/learn/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+.tmp/
+*.tmp
